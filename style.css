@@ -1,0 +1,66 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    background-color: hsl(47, 88%, 63%);
+    font-family: "Figtree", sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.main {
+    width: 360px;
+    background-color: white;
+    border-radius: 20px;
+    padding: 10px;
+    box-shadow: 10px 10px 0px;
+}
+
+.wallpaper {
+    margin: 10px;
+    border-radius: 20px;
+}
+
+.category {
+    font-size:16px;
+    width: 80px;
+    color: hsl(0, 0%, 7%);
+    background-color: hsl(47, 88%, 63%);
+    border-radius: 10px;
+    padding: 5px;
+    text-align: center;
+    margin: 10px;
+}
+
+.name {
+    font-size:16px;
+}
+
+p {
+    font-size: 16px;
+    color: hsl(0, 0%, 42%);
+        margin: 10px;
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: 800;
+    color: hsl(0, 0%, 7%);
+    margin: 10px;
+}
+
+.author {
+    display: flex;
+    align-items: center;
+    margin: 10px;
+}
+
+.profile-picture {
+  width: 32px;   /* adjust to size you want */
+  height: 32px;
+  margin: 10px 10px 0 0;
+
+}
